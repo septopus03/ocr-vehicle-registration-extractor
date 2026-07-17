@@ -1,0 +1,661 @@
+{
+    "document_id": "81a388ae-e092-48b8-84f2-1ca4992c42b7",
+    "source_filename": "testovaci dokument CZ 4.png",
+    "created_at": "2026-07-17T23:10:50",
+    "document": {
+        "is_technical_document": true,
+        "document_type": "VEHICLE_TECHNICAL_CERTIFICATE",
+        "confidence": 0.8,
+        "matched_keywords": [
+            "VOZIDLO",
+            "VIN",
+            "ZNAČKA",
+            "ZNACKA",
+            "OSVĚDČENÍ O REGISTRACI",
+            "IDENTIFIKAČNÍ ČÍSLO VOZIDLA"
+        ]
+    },
+    "vehicle": {
+        "vin": "715200720181832AP",
+        "registration_plate": "1AB2345",
+        "brand": "VOZIDLA",
+        "model": "OBCHODNÍ NÁZEV",
+        "first_registration_date": "2020-06-15",
+        "first_registration_year": 2020,
+        "validation": {
+            "vin": {
+                "valid": true,
+                "length_valid": true,
+                "characters_valid": true,
+                "error": null
+            },
+            "vin_global_value": "715200720181832AP",
+            "vin_contextual_value": "715200720181832AP",
+            "vin_double_check_passed": true
+        },
+        "extraction_details": {
+            "registration_plate": {
+                "value": "1AB2345",
+                "confidence": null,
+                "method": "global_regex",
+                "source_text": "1AB 2345"
+            },
+            "brand": {
+                "value": "VOZIDLA",
+                "confidence": 0.9979143142700195,
+                "method": "same_line",
+                "source_text": "D.1 ZNAČKA VOZIDLA"
+            },
+            "model": {
+                "value": "OBCHODNÍ NÁZEV",
+                "confidence": 0.9760670065879822,
+                "method": "same_line",
+                "source_text": "D.3 OBCHODNÍ NÁZEV"
+            },
+            "first_registration": {
+                "value": "15.06.2020",
+                "confidence": 0.9999662637710571,
+                "method": "following_line_ranked",
+                "source_text": "15.06.2020"
+            },
+            "vin_contextual": {
+                "value": "715200720181832AP",
+                "confidence": 0.9999971389770508,
+                "source_text": "715/2007*2018/1832AP",
+                "method": "contextual_vin"
+            }
+        }
+    },
+    "manual_review": {
+        "required": false,
+        "status": "processed",
+        "reasons": []
+    },
+    "raw_ocr_text": "DEMO DOKUMENT – VZOR NA TESTOVÁNÍ OCR\nNEJEDNÁ SE O PRAVÝ ÚŘEDNÍ DOKLAD\nTECHNICKÝPRÜKAZ\nCZ\nČESKÁ REPUBLIKA\nUAA 123456\nEVROPSKÉ SPOLEČENSTVÍ\nA REGISTRAČNÍ ZNAČKA VOZIDLA\nB DATUM PRVNÍ REGISTRACE VOZIDLA\nDOPLÑUJÍCÍ ÚDAJE\n1AB 2345\n15.06.2020\n17\nČÍSLO MOTORU / KÓD MOTORU\nDPCA\nC.1 DRŽITEL (přijmeni nebo název / jméno)\n18\nPŘEVODOVKA / POČET STUPÑÙ\nMANUÁLNÍ/ 6\nNOVÁK JAN\n19\nEMISNÍ NORMA\nEURO 6d-TEMP\nC.1.2 / C.1.3 ADRESA POBYTU / SÍDLO\nJÁNSKÁ 123/45, 602 00 BRNO\n20\nEMISNÍ KÓD\n715/2007*2018/1832AP\n21\nSTAV TACHOMETRU\n24500 km\nD.1 ZNAČKA VOZIDLA\nD.2 TYP / VARIANTA / VERZE\nŠKODA\n5E / OCTAVIA / 1.5 TSI ACT\n22\nHLADINA HLUKU\nD.3 OBCHODNÍ NÁZEV\nE\nIDENTIFIKAČNÍ ČÍSLO VOZIDLA (VIN)\nU.1 90.0 dB(A) při stání\nU.2 3750 min{1\nU.3 72.0 dB(A) za jizdy\nOCTAVIA\nTMBJR7NE5L0212345\n23\nPOZNÁMKY\nF.1\nNEJVYŠŠÍTECHNICKY PŘÍPUSTNÁ HMOTNOST\nROZMĚRY [mm]\nVOZIDLO JE VYBAVENO SYSTÉMEM MONITOROVÁNÍ TLAKU V PNEUMATIKÁCH.\n1905 kg\nDÉLKA\n4689\nVOZIDLO JE VYBAVENO SYSTÉMEM START-STOP.\nF.2\nNEJVYŠŠÍ POVOLENÁ HMOTNOST\nVOZIDLO SPLÑUJE POŽADAVKY SMĚRNICE 2007/46/ES.\nŠÍŘKA\n1829\n1905 kg\nG\nPROVOZNÍ HMOTNOST\nVÝŠKA\n1470\n1385 kg\nROZVOR\n2686\nPNEUMATIKY/KOLA\n41\nROZMÉR A DRUH PNEUMATIK NA NÁPRAVÊ / ZDVOJENÍ\nJ\nKATEGORIE VOZIDLA\nROZMĚR ROZCHODU [mm]\n1. 205/55 R16 91V\nNE\nM1\n2. 205/55 R16 91V\nNE\nK\nČÍSLO SCHVÁLENÍ TYPU\nNÁPRAVA 1\n1543\ne8*2007/46*0301*15\n1520\n42\nROZMR RÁFKÙ NA NÁPRAVÉ\nNÁPRAVA 2\n1498 cm³\n1. 6.5Jx 16 ET46\n2.\n6.5J x 16\nET46\nP.1\nZDVIHOVÝ OBJEM VÁLCÙ\nP.2\nNEJVYŠŠÍVÝKON\n110.00 kW\nPOČET NÁPRAV\n2\n43\nNEJVYŠŠÍ KONSTRUKČNÍ RYCHLOST\n210 km·h{1\nP.3\nDRUH PALIVA/ ZDROJ ENERGIE\nBENZÍN\nPOHONNÉ NÁPRAVY\n1\nBRZDY\nPŘÍPOJNÉ ZAŘÍZENÍ (TAŽNÉ)\nQ\nVÝKON/HMOTNOST\n0.079 kW/kg\n36\nPROVOZNÍ\nANO\n0.1\nBRZDÊNÉ\n1600 kg\nR\nBARVA\nČERNÁ METALÍZA\n37\nPARKOVACÍ\nANO\n0.2\nNEBRZDÊNÉ\n750 kg\nS.1\nPOČET MÍST K SEZENÍ (včetné mista řidiče)\n5\n0\n38\nODLEHČOVACÍ\nNE\nS.2\nPOČET MÍST K STÁNÍ\nČÍSLO OSVĚDČENÍ O REGISTRACI\nVYDÁL\nRAZÍTKO A PODPIS\nMAGISTRÁT MÉSTA BRNA\nV BRNÉ\nDNE\nUAA 123456\nODBOR DOPRAVY\n15.06.2020",
+    "ocr_lines": [
+        {
+            "text": "DEMO DOKUMENT – VZOR NA TESTOVÁNÍ OCR",
+            "confidence": 0.9735121726989746
+        },
+        {
+            "text": "NEJEDNÁ SE O PRAVÝ ÚŘEDNÍ DOKLAD",
+            "confidence": 0.9959248304367065
+        },
+        {
+            "text": "TECHNICKÝPRÜKAZ",
+            "confidence": 0.972538411617279
+        },
+        {
+            "text": "CZ",
+            "confidence": 0.9864791631698608
+        },
+        {
+            "text": "ČESKÁ REPUBLIKA",
+            "confidence": 0.9986667633056641
+        },
+        {
+            "text": "UAA 123456",
+            "confidence": 0.984586238861084
+        },
+        {
+            "text": "EVROPSKÉ SPOLEČENSTVÍ",
+            "confidence": 0.9706308245658875
+        },
+        {
+            "text": "A REGISTRAČNÍ ZNAČKA VOZIDLA",
+            "confidence": 0.974949836730957
+        },
+        {
+            "text": "B DATUM PRVNÍ REGISTRACE VOZIDLA",
+            "confidence": 0.9992114305496216
+        },
+        {
+            "text": "DOPLÑUJÍCÍ ÚDAJE",
+            "confidence": 0.9576324224472046
+        },
+        {
+            "text": "1AB 2345",
+            "confidence": 0.9998915791511536
+        },
+        {
+            "text": "15.06.2020",
+            "confidence": 0.9999662637710571
+        },
+        {
+            "text": "17",
+            "confidence": 0.9999955892562866
+        },
+        {
+            "text": "ČÍSLO MOTORU / KÓD MOTORU",
+            "confidence": 0.9832730293273926
+        },
+        {
+            "text": "DPCA",
+            "confidence": 0.9999951124191284
+        },
+        {
+            "text": "C.1 DRŽITEL (přijmeni nebo název / jméno)",
+            "confidence": 0.9725822806358337
+        },
+        {
+            "text": "18",
+            "confidence": 0.9999990463256836
+        },
+        {
+            "text": "PŘEVODOVKA / POČET STUPÑÙ",
+            "confidence": 0.957937479019165
+        },
+        {
+            "text": "MANUÁLNÍ/ 6",
+            "confidence": 0.9603548645973206
+        },
+        {
+            "text": "NOVÁK JAN",
+            "confidence": 0.9997734427452087
+        },
+        {
+            "text": "19",
+            "confidence": 0.9999976754188538
+        },
+        {
+            "text": "EMISNÍ NORMA",
+            "confidence": 0.9626845717430115
+        },
+        {
+            "text": "EURO 6d-TEMP",
+            "confidence": 0.9996806979179382
+        },
+        {
+            "text": "C.1.2 / C.1.3 ADRESA POBYTU / SÍDLO",
+            "confidence": 0.9852885603904724
+        },
+        {
+            "text": "JÁNSKÁ 123/45, 602 00 BRNO",
+            "confidence": 0.9862608313560486
+        },
+        {
+            "text": "20",
+            "confidence": 0.9999992251396179
+        },
+        {
+            "text": "EMISNÍ KÓD",
+            "confidence": 0.9881157875061035
+        },
+        {
+            "text": "715/2007*2018/1832AP",
+            "confidence": 0.9999971389770508
+        },
+        {
+            "text": "21",
+            "confidence": 0.9999983906745911
+        },
+        {
+            "text": "STAV TACHOMETRU",
+            "confidence": 0.9990754723548889
+        },
+        {
+            "text": "24500 km",
+            "confidence": 0.9999371767044067
+        },
+        {
+            "text": "D.1 ZNAČKA VOZIDLA",
+            "confidence": 0.9979143142700195
+        },
+        {
+            "text": "D.2 TYP / VARIANTA / VERZE",
+            "confidence": 0.9599399566650391
+        },
+        {
+            "text": "ŠKODA",
+            "confidence": 0.9982154965400696
+        },
+        {
+            "text": "5E / OCTAVIA / 1.5 TSI ACT",
+            "confidence": 0.9893388152122498
+        },
+        {
+            "text": "22",
+            "confidence": 0.9999988675117493
+        },
+        {
+            "text": "HLADINA HLUKU",
+            "confidence": 0.9995772242546082
+        },
+        {
+            "text": "D.3 OBCHODNÍ NÁZEV",
+            "confidence": 0.9760670065879822
+        },
+        {
+            "text": "E",
+            "confidence": 0.9999443292617798
+        },
+        {
+            "text": "IDENTIFIKAČNÍ ČÍSLO VOZIDLA (VIN)",
+            "confidence": 0.9900539517402649
+        },
+        {
+            "text": "U.1 90.0 dB(A) při stání",
+            "confidence": 0.9600889086723328
+        },
+        {
+            "text": "U.2 3750 min{1",
+            "confidence": 0.9382410049438477
+        },
+        {
+            "text": "U.3 72.0 dB(A) za jizdy",
+            "confidence": 0.9925945401191711
+        },
+        {
+            "text": "OCTAVIA",
+            "confidence": 0.9996779561042786
+        },
+        {
+            "text": "TMBJR7NE5L0212345",
+            "confidence": 0.999984622001648
+        },
+        {
+            "text": "23",
+            "confidence": 0.9999995231628418
+        },
+        {
+            "text": "POZNÁMKY",
+            "confidence": 0.9982758164405823
+        },
+        {
+            "text": "F.1",
+            "confidence": 0.999897301197052
+        },
+        {
+            "text": "NEJVYŠŠÍTECHNICKY PŘÍPUSTNÁ HMOTNOST",
+            "confidence": 0.9880453944206238
+        },
+        {
+            "text": "ROZMĚRY [mm]",
+            "confidence": 0.960158109664917
+        },
+        {
+            "text": "VOZIDLO JE VYBAVENO SYSTÉMEM MONITOROVÁNÍ TLAKU V PNEUMATIKÁCH.",
+            "confidence": 0.983466386795044
+        },
+        {
+            "text": "1905 kg",
+            "confidence": 0.9997420907020569
+        },
+        {
+            "text": "DÉLKA",
+            "confidence": 0.9999572038650513
+        },
+        {
+            "text": "4689",
+            "confidence": 0.999998927116394
+        },
+        {
+            "text": "VOZIDLO JE VYBAVENO SYSTÉMEM START-STOP.",
+            "confidence": 0.98582923412323
+        },
+        {
+            "text": "F.2",
+            "confidence": 0.9999745488166809
+        },
+        {
+            "text": "NEJVYŠŠÍ POVOLENÁ HMOTNOST",
+            "confidence": 0.9858918786048889
+        },
+        {
+            "text": "VOZIDLO SPLÑUJE POŽADAVKY SMĚRNICE 2007/46/ES.",
+            "confidence": 0.9729740023612976
+        },
+        {
+            "text": "ŠÍŘKA",
+            "confidence": 0.9503188133239746
+        },
+        {
+            "text": "1829",
+            "confidence": 0.9999995827674866
+        },
+        {
+            "text": "1905 kg",
+            "confidence": 0.9995723366737366
+        },
+        {
+            "text": "G",
+            "confidence": 0.9999908208847046
+        },
+        {
+            "text": "PROVOZNÍ HMOTNOST",
+            "confidence": 0.976012647151947
+        },
+        {
+            "text": "VÝŠKA",
+            "confidence": 0.9896857142448425
+        },
+        {
+            "text": "1470",
+            "confidence": 0.999999463558197
+        },
+        {
+            "text": "1385 kg",
+            "confidence": 0.9998089671134949
+        },
+        {
+            "text": "ROZVOR",
+            "confidence": 0.9999373555183411
+        },
+        {
+            "text": "2686",
+            "confidence": 0.9999985098838806
+        },
+        {
+            "text": "PNEUMATIKY/KOLA",
+            "confidence": 0.9999318718910217
+        },
+        {
+            "text": "41",
+            "confidence": 0.9999989867210388
+        },
+        {
+            "text": "ROZMÉR A DRUH PNEUMATIK NA NÁPRAVÊ / ZDVOJENÍ",
+            "confidence": 0.9788656234741211
+        },
+        {
+            "text": "J",
+            "confidence": 0.9997417330741882
+        },
+        {
+            "text": "KATEGORIE VOZIDLA",
+            "confidence": 0.9992561340332031
+        },
+        {
+            "text": "ROZMĚR ROZCHODU [mm]",
+            "confidence": 0.9728527069091797
+        },
+        {
+            "text": "1. 205/55 R16 91V",
+            "confidence": 0.9516470432281494
+        },
+        {
+            "text": "NE",
+            "confidence": 0.999993085861206
+        },
+        {
+            "text": "M1",
+            "confidence": 0.9998281598091125
+        },
+        {
+            "text": "2. 205/55 R16 91V",
+            "confidence": 0.9998643398284912
+        },
+        {
+            "text": "NE",
+            "confidence": 0.9999943971633911
+        },
+        {
+            "text": "K",
+            "confidence": 0.8899140357971191
+        },
+        {
+            "text": "ČÍSLO SCHVÁLENÍ TYPU",
+            "confidence": 0.9873144030570984
+        },
+        {
+            "text": "NÁPRAVA 1",
+            "confidence": 0.9958752393722534
+        },
+        {
+            "text": "1543",
+            "confidence": 0.9999992847442627
+        },
+        {
+            "text": "e8*2007/46*0301*15",
+            "confidence": 0.9999942779541016
+        },
+        {
+            "text": "1520",
+            "confidence": 0.9999992847442627
+        },
+        {
+            "text": "42",
+            "confidence": 0.9999990463256836
+        },
+        {
+            "text": "ROZMR RÁFKÙ NA NÁPRAVÉ",
+            "confidence": 0.990276575088501
+        },
+        {
+            "text": "NÁPRAVA 2",
+            "confidence": 0.9991464614868164
+        },
+        {
+            "text": "1498 cm³",
+            "confidence": 0.9516820907592773
+        },
+        {
+            "text": "1. 6.5Jx 16 ET46",
+            "confidence": 0.9590132236480713
+        },
+        {
+            "text": "2.",
+            "confidence": 0.9999637603759766
+        },
+        {
+            "text": "6.5J x 16",
+            "confidence": 0.9591594338417053
+        },
+        {
+            "text": "ET46",
+            "confidence": 0.999993085861206
+        },
+        {
+            "text": "P.1",
+            "confidence": 0.9999874234199524
+        },
+        {
+            "text": "ZDVIHOVÝ OBJEM VÁLCÙ",
+            "confidence": 0.9759165048599243
+        },
+        {
+            "text": "P.2",
+            "confidence": 0.9999799728393555
+        },
+        {
+            "text": "NEJVYŠŠÍVÝKON",
+            "confidence": 0.9440091252326965
+        },
+        {
+            "text": "110.00 kW",
+            "confidence": 0.9997857213020325
+        },
+        {
+            "text": "POČET NÁPRAV",
+            "confidence": 0.998655378818512
+        },
+        {
+            "text": "2",
+            "confidence": 0.9999973773956299
+        },
+        {
+            "text": "43",
+            "confidence": 0.9999994039535522
+        },
+        {
+            "text": "NEJVYŠŠÍ KONSTRUKČNÍ RYCHLOST",
+            "confidence": 0.9562283754348755
+        },
+        {
+            "text": "210 km·h{1",
+            "confidence": 0.8995338678359985
+        },
+        {
+            "text": "P.3",
+            "confidence": 0.9999707341194153
+        },
+        {
+            "text": "DRUH PALIVA/ ZDROJ ENERGIE",
+            "confidence": 0.9930865168571472
+        },
+        {
+            "text": "BENZÍN",
+            "confidence": 0.999555766582489
+        },
+        {
+            "text": "POHONNÉ NÁPRAVY",
+            "confidence": 0.9968541860580444
+        },
+        {
+            "text": "1",
+            "confidence": 0.9999779462814331
+        },
+        {
+            "text": "BRZDY",
+            "confidence": 0.9999955892562866
+        },
+        {
+            "text": "PŘÍPOJNÉ ZAŘÍZENÍ (TAŽNÉ)",
+            "confidence": 0.9243409633636475
+        },
+        {
+            "text": "Q",
+            "confidence": 0.9998846054077148
+        },
+        {
+            "text": "VÝKON/HMOTNOST",
+            "confidence": 0.9986709356307983
+        },
+        {
+            "text": "0.079 kW/kg",
+            "confidence": 0.9998905062675476
+        },
+        {
+            "text": "36",
+            "confidence": 0.9999976754188538
+        },
+        {
+            "text": "PROVOZNÍ",
+            "confidence": 0.9997965097427368
+        },
+        {
+            "text": "ANO",
+            "confidence": 0.9997296333312988
+        },
+        {
+            "text": "0.1",
+            "confidence": 0.9991042613983154
+        },
+        {
+            "text": "BRZDÊNÉ",
+            "confidence": 0.9196170568466187
+        },
+        {
+            "text": "1600 kg",
+            "confidence": 0.9997678995132446
+        },
+        {
+            "text": "R",
+            "confidence": 0.9999895095825195
+        },
+        {
+            "text": "BARVA",
+            "confidence": 0.9999922513961792
+        },
+        {
+            "text": "ČERNÁ METALÍZA",
+            "confidence": 0.9975475072860718
+        },
+        {
+            "text": "37",
+            "confidence": 0.9999989867210388
+        },
+        {
+            "text": "PARKOVACÍ",
+            "confidence": 0.9993151426315308
+        },
+        {
+            "text": "ANO",
+            "confidence": 0.9997722506523132
+        },
+        {
+            "text": "0.2",
+            "confidence": 0.9998133778572083
+        },
+        {
+            "text": "NEBRZDÊNÉ",
+            "confidence": 0.9324963688850403
+        },
+        {
+            "text": "750 kg",
+            "confidence": 0.9361587166786194
+        },
+        {
+            "text": "S.1",
+            "confidence": 0.9975950121879578
+        },
+        {
+            "text": "POČET MÍST K SEZENÍ (včetné mista řidiče)",
+            "confidence": 0.9639136791229248
+        },
+        {
+            "text": "5",
+            "confidence": 0.9999923706054688
+        },
+        {
+            "text": "0",
+            "confidence": 0.9991636276245117
+        },
+        {
+            "text": "38",
+            "confidence": 0.9999988675117493
+        },
+        {
+            "text": "ODLEHČOVACÍ",
+            "confidence": 0.9943698644638062
+        },
+        {
+            "text": "NE",
+            "confidence": 0.9999935626983643
+        },
+        {
+            "text": "S.2",
+            "confidence": 0.9970642924308777
+        },
+        {
+            "text": "POČET MÍST K STÁNÍ",
+            "confidence": 0.9916800260543823
+        },
+        {
+            "text": "ČÍSLO OSVĚDČENÍ O REGISTRACI",
+            "confidence": 0.9734487533569336
+        },
+        {
+            "text": "VYDÁL",
+            "confidence": 0.9940246343612671
+        },
+        {
+            "text": "RAZÍTKO A PODPIS",
+            "confidence": 0.9992302656173706
+        },
+        {
+            "text": "MAGISTRÁT MÉSTA BRNA",
+            "confidence": 0.9629399180412292
+        },
+        {
+            "text": "V BRNÉ",
+            "confidence": 0.9138679504394531
+        },
+        {
+            "text": "DNE",
+            "confidence": 0.9999942779541016
+        },
+        {
+            "text": "UAA 123456",
+            "confidence": 0.9999254941940308
+        },
+        {
+            "text": "ODBOR DOPRAVY",
+            "confidence": 0.9996205568313599
+        },
+        {
+            "text": "15.06.2020",
+            "confidence": 0.9999947547912598
+        }
+    ]
+}

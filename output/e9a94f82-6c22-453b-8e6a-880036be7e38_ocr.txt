@@ -1,0 +1,204 @@
+VOZIDLO
+1 Druh
+OSOBNÉ VOZIDLO
+2 J Kategória
+WE
+41 Rozmer a druh pneumatík na náprave /zdvojená
+WE
+M1
+VIE
+3EVIN
+4 D.1 Značka
+TMBJC25J7B3209567
+185/60 R14 82T/NIE
+ŠKODA
+185/60 R14 82T/NIE
+5 D.3 Obchodný názov
+FABIA
+3.1/NIE
+hen:e402
+6-8 D.2 Typ/variantAverzia
+5J/ACCGGBX01/NFM5FM52T08814N
+-/NIE
+9 Výrobca vozidla (podvozku)
+ŠKODA AUTO A.S.,CZE
+42 Rozmer-ráfikov na nápraye we
+10 K Číslo typoveho schválenia ES
+6Jx14ET37
+.
+e11*2001/116*0291*30
+11 Dátum typového schválenia ES
+2.
+6Jx14 ET 37
+24.12.2010
+MOTOR A PREVODOVKA
+1000
+12 Výrobca motora
+4.
+WONDR
+VOLKSWAGEN AG,DEU
+176m.h-1
+43 T Najväčšia konštrukčná rýchlost vozidla
+13 P.5 Identifikačné číslo motora (typ)
+CGGB703139
+S2AS
+SPÁJACIE ZARIADENIE
+14 P.1 Zdvihový objem valcov
+1390.0m³
+15 Katalyzátor
+KAT
+44.1 Trieda SK
+16-17 P.2/P.4 Najväčšívýkon motora/otáčky
+63.00W/
+500min-1
+44.2 Značka
+18 P.3 Druh paliva/zdroj energie
+BA 95 B
+44.3 Typ
+19 Q Výkon / hmotnost (kat. L)
+SK
+kyv.kg
+45 Schvalovacia značka
+SK
+20 Prevodovka / počet stupňov
+MT/5
+6
+46.1-3 Najväčšia prípustná hmotnost v bode spojenia
+KAROSÉRIA (NADSTAVBA)
+4STS
+Jees
+spodný záves
+kg
+točnica
+kg
+horný záves
+50kg
+21 Druh (typ)
+AC KOMBI
+SK
+EMISIE ZVÖKU
+42.0
+CINTU
+10480
+22 R Farba
+BIELA
+47 ES/EHK
+51-02
+23 Výrobca
+ŠKODA AUTO A.S.,CZE
+48.1-3 Hladina vonkajšieho zvuku vozidla
+U.1 stojaceho
+U.2 pri ótäčkach
+24 Výrobné číslo
+73.0dB(A)
+3750min1
+25.1 S.1 Počet miest na sedenie / z toho núdzových
+5/0
+U.3 za jazdy
+72.01B(A)
+25.2 S.2 Počet miest na státie
+25.3 Počet ložok
+EMISIE A SPOTREBA
+0
+kg
+49 V.9 Emisie ES/EHK
+26 Zataženie strechy
+715/2007*692/2008A (EURO 5)
+27 Objem skrine-Cisterný
+aArs
+0.0
+50 Dymivost ES/EHK
+45.b
+51.1 V.1 CO
+0.1350
+g.km51.2 V.2 HC
+0.0480
+g.km-1
+28 W Objem palivovej nádrže
+51.3 V.3 NOx
+g.km{-1.4 V.4 HC+NOx
+g.km!
+0.0260
+ROZMERYA HMOTNOSTI
+51.5 V.5 Častice
+20
+51.6 V.6 Kor. súčinitel absorpcie
+d:
+S:
+1642mm, v:
+1498m
+29 Celkové rozmery
+4247m,
+51.7 V.7 CO2
+139g.km-1
+51.8 V.8 Spotreba paliva
+5.9100km
+NLL12
+d:
+6nm, s:
+0im
+30 Rozmery ložnej plochy
+1124g
+DALŠIE ÚRADNÉ ZÁZNAMY
+31 G Prevádzková hmotnost
+15798
+Spotreba paliva: mesto: 1.100 km1, mimomesto: 1.100 km1, kombinovaná: 5.91.100 km1
+32 E.1 Najvačšia prípustná celková hmotnost
+2000
+33 N Najväčšia prípustná hmotnost pripadajúca na náprau12/3/4
+13800
+8007810g
+2579g
+34 F.3 Najväčsia pripustná hmotnost jazdnef supra
+Zvláśtna výbava:
+35 Najvacšia pripustná hmotnost pripojneho vožidla
+KLIMATIZÁCIA, ZARIAD. PROTI NEOPR.POUŽ., PRIDAVNÉ SVETLOMETY, TÓNOVANÉ
+1000g
+O.2 nebrzdeného:
+450g
+SKLÁ, AIRBAG, EBD, TEMPOMAT, OKNÁ OD B-STL PIKA S VYŠŠÍM STUPÑOM
+0.1 brzdeného:
+TÓNOVANIA
+S'500
+BRZDY
+611-300J14e.0384.30
+36 ES/EHK
+13-10
+E4E
+SKOSV
+37.4 Núdzová
+51.8: Spotreba paliva stanovená výrobcom:
+37.1 Prevádzková
+ÁNO
+ANO
+mesto: 8.0; mimo mesto: 4.7; kombinovaná: 5.9 l/100km
+UAILC
+37.5ABS
+DMENELPPSTOS8INA
+88
+37.2 Parkovacia
+ÁNO
+ANO
+1) Alternativne použitie ráfikov a pneumatik:
+37.3 Odlahčovacia
+NIE
+195/55 R15 85H#6Jx15 ET43;
+205/45 R16 83H#6,5Jx16 ET43;
+NÁPRAVY
+ALU
+185/55 R15 81T M+S#6J×15 ET43;
+165/70 R14 81T#5Jx14 ET35
+38 Druh kolies
+DISKOVÉ
+39 L Počet hapray E
+toho poháňaných 1:
+only without TPC
+2
+ÁNO2:
+NIE
+3:
+NIE
+40 M Rázvor [mm]
+4:
+NIE
+2451

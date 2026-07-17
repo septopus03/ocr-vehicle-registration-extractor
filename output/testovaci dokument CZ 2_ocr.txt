@@ -1,0 +1,221 @@
+DEMO DOKUMENT - VZOR NA TESTOVÁNÍ OCR
+NEJEDNÁ SE O PRAVÝ ÚŘEDNÍ DOKLAD
+VOZIDLO
+41 Rozměr a druh pneumatik na nápravě / zdvojeni
+1 Druh
+NÁKLADNÍ AUTOMOBIL
+1.
+205/75 R16C 113/111R
+NE
+2 Kategorie
+N2
+3 E VIN
+VF1VB000X69321567
+2.
+205/75 R16C 113/111R
+NE
+4 D.1 Značka
+VOLKSWAGEN
+3.
+-/NE
+5 D.3 Obchodní název
+CRAFTER
+4.
+-/NE
+6-8 D.2 Typ / varianta / verze
+2E/ F37 / 2.0 TDI
+42 Rozměr ráfkú na nápravě
+9 Výrobce vozidla (podvozku)
+VOLKSWAGEN AG, DE
+1.
+6.5Jx16 ET51
+10 K Čislo schválení typu
+e1*2007/46*1797*09
+2.
+6.5Jx16 ET51
+11 Datum schváleni typu
+28.09.2018
+3.
+MOTOR A PŘEVODOVKA
+4.
+12 Výrobce motoru
+VOLKSWAGEN AG, DE
+43 T Největši konstrukční rýchlost vozidla
+135 km·h-1
+13 P.5 Identifikační čislo motoru (typ)
+DAVA
+SPŘÁVaJÍCÍ ZAŘÍZENÍ
+14 P.1 Zdvihový objem válcú
+1968 cm³
+15 Katalyzátor
+ÁNO
+44.1 Třída
+A50-X
+16 P.2 / P.4
+Největší výkon motoru / otáčky
+103.00
+kW/
+3500 mi^{1
+44.2 Značka
+ORIS
+17 P.3 Druh paliva / zdroj energie
+NAFTA
+44.3 Typ
+4522
+19 Q Výkon / hmotnost (kW/kg)
+0.057 kW/kg
+45 Schvalovaci značka
+e13 00-7654
+20 Převodovka / počet stupňú
+MANUÁLNÍ / 6
+46.1-3 Největši technicky připustná hmotnost v bodě spojení
+KAROSERIE (NÁDSTAVBA)
+svislé zatižení
+120 kg
+vodorovné zatíženi
+120 kg
+točivý moment
+- Nm
+21 Druh (typ)
+SKŘÍÑOVÁ
+EMISE ZVUKU
+22 R Barva
+BÍLÁ
+47 EU/ES č.
+51-01
+23 Výrobce
+VOLKSWAGEN AG, DE
+48.1-3 Hladina vnějšiho hluku vozidla
+24 Výrobní číslo
+U.1 ve stavu stání
+90.0 dB(A)
+U.2 při otáčkách
+3750 min^{-1
+25.1 S.1 Počet mist k sezení / z toho nouzových
+3/0
+U.3 za jízdy
+71.0 dB(A)
+25.2 S.2 Počet mist k stáni
+0
+25.3 Počet lüžek
+0
+EMISIE A SPOTŘEBA
+26 Zatízení střechy
+100 kg
+49 V.9 Směrnice ES/ES č.
+715/2007*2018/1832AP (EURO 6d-TEMP)
+27 Objem nákladového prostoru
+- m³
+50 Spotřeba paliva / energie
+28 W Objem palivové nádrže
+75.01
+51.1 V.1 CO
+0.0010 g-km^1
+51.2 V.2 HC
+0.0090 g-km^-1
+ROZMĚRY A HMOTNOSTI
+51.3 V.3 NOx
+0.0180 g-km^{1
+51.4
+V.4
+HC+NOx
+0.0270 g-km^{1
+29 Celkové rozměry
+d:
+5991 mm,
+5:
+2040mm,
+v:
+2590 mm
+51.5 V.5 Částice
+0.0004 g-km^-1
+51.6
+V.6
+Korekční souč. absorpce
+0.72 m^{-1
+30 Rozměry ložné plochy
+d:
+3265 mm,
+5:
+1832mm,
+v:
+1932 mm
+51.7 V.7 CO₂
+174 g-km^-1
+51.8
+V.8
+Spotřeba paliva
+6.6 1/100 km
+31 G Provozní hmotnost
+2155 kg
+DALŠÍ ÚŘEDNÍ ZÁZNAMY
+32 F.1 Největši technicky připustná celková hmotnost
+3500 kg
+- Vozidlo splñuje požadavky směrnice 2007/46/ES.
+Vozidlo je vybaveno systémem monitorování tlaku v pneumatikách
+33 N Největši technicky přípustná hmotnost připadajici na nápravu
+1:
+1800/2:2100
+- Vozidlo je vybaveno systémem Start-Stop.
+3600 / 5200 kg
+Vozidlo má zařízení na záznam dat o jízdě.
+34 F.3 Největši technicky připustná hmotnost jizdni soupravy
+7000 kg
+35 Největši technicky připustná hmotnost připojeného vozidla
+ZÁZNAMY O SCHVALOVACÍCH PROHLÍDKÁCH
+O.1 brzděného:
+2500 kg
+O.2 nebrzdéného:
+750 kg
+1. Datum:
+22.10.2021
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+BRZDY
+2. Datum:
+22.10.2023
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+36 EU/ES .
+13H
+3. Datum:
+22.10.2025
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+37.1 Provožoní
+ANO
+37.4 Núdzová
+ÁNO
+4. Datum:
+22.10.2027
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+37.2 Parkovaci
+ANO
+37.5 ABS
+ÁNO
+5. Datum:
+22.10.2029
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+37.3 Odlehčovaci
+NE
+NÁPRAVY
+DVOJNÁPRAVOVÉ
+6. Datum:
+Výsledek:
+Podpis / Razítko:
+39 L Počet náprav
+2
+, z toho poháněných:
+1. ÁNO
+2. NE
+3. NE
+4. NE
+40 M Rozvor náprav
+3640 mm

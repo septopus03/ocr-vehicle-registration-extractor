@@ -1,0 +1,224 @@
+DEMO DOKUMENT – VZOR NA TESTOVÁNÍ OCR
+NEJEDNÁ SE O PRAVÝ ÚŘEDNÍ DOKLAD
+VOZIDLO
+41 Rozměr a druh pneumatik na nápravě / zdvojení
+1 Druh
+OSOBNÍ AUTOMOBIL
+1.
+225/45 R17 91W
+2 Kategorie
+M1
+3 E VIN
+TMBLJ9NP7M7056789
+2.
+225/45 R17 91W
+4 D.1 Značka
+SEAT
+3.
+-/NE
+5 D.3 Obchodní název
+LEON
+4.
+-/NE
+6-8 D.2 Typ / varianta / verze
+KL1 / XPERIENCE/ 2.0 TDI
+42
+Rozměr ráfkú na nápravê
+9 Výrobce vozidla (podvozku)
+SEAT, S.A., ES
+1.
+7Jx17
+ET46
+10 K Číslo schválení typu
+e9*2007/46*3165*20
+2.
+7Jx17
+ET46
+11 Datum schválení typu
+17.06.2020
+3.
+MOTOR A PŘEVODOVKA
+4.
+12 Výrobce motoru
+SEAT, S.A., ES
+43 T Největší konstrukční rýchlost vozidla
+210 km-h-1
+13 P.5 Identifikační čislo motoru (typ)
+DFGA
+SPŘÁVAJÍCÍ ZAŘÍZENÍ
+14 P.1 Zdvihový objem válcù
+1968 cm³
+15 Katalyzátor
+ÁNO
+44.1 Třída
+A50-X
+16 P.2 / P.4 Největší výkon motoru / otáčky
+110.00
+kW/
+3500 min-1
+44.2 Značka
+WESTFALIA
+17 P.3 Druh paliva / zdroj energie
+NAFTA
+44.3 Typ
+313 414
+19 Q Výkon / hmotnost (kW/kg)
+0.061 kW/kg
+45 Schvalovaci značka
+e13 00-1357
+20 Převodovka / počet stupňú
+AUTOMATICKÁ / 7
+46.1-3 Největší technicky přípustná hmotnost v bodě spojení
+KAROSERIE (NÁDSTAVBA)
+svislé zatižení
+90 kg
+vodorovné zatižení
+90 kg
+točivý moment
+- Nm
+21 Druh (typ)
+HATCHBACK
+EMISE ZVUKU
+22 R Barva
+ŠEDÁ METALÍZA
+CZ
+47 EU/ES č.
+51-03
+23 Výrobce
+SEAT, S.A., ES
+48.1-3 Hladina vnějšiho hluku vozidla
+24 Výrobní číslo
+U.1 ve stavu stání
+90.0 dB(A)
+U.2 při otáčkách
+3750 min1
+25.1 S.1 Počet mist k sezení / z toho nouzových
+5/0
+U.3 za jízdy
+72.0 dB(A)
+25.2 S.2 Počet mist k stání
+0
+25.3 Počet lüžek
+0
+EMISIE A SPOTŘEBA
+26 Zatižení střechy
+75 kg
+49 V.9 Směrnice ES/ES č.
+715/2007*2018/1832AP (EURO 6d)
+27 Objem nákladového prostoru
+- m{³
+50 Spotřeba paliva / energie
+28 W Objem palivové nádrže
+50.01
+51.1 V.1 CO
+0.0016 g-km-1
+51.2 V.2 HC
+0.0100 g-km^-1
+ROZMĚRY A HMOTNOSTI
+51.3 V.3 NOx
+0.0210 g-km^{-1
+51.4
+V.4 HC+NOx
+0.0310 g-km^{-1
+29 Celkové rozměry
+d:
+4368 mm,
+š:
+1799mm,
+v:
+1458 mm
+51.5 V.5 Částice
+0.0005 g-km-1
+51.6
+V.6
+Korekční souč. absorpce
+0.72 m^{1
+30 Rozměry ložné plochy
+d:
+- mm,
+š:
+- mm,
+v:
+- mm
+51.7 V.7 CO₂
+124 g·km^{-1
+51.8
+V.8
+Spotřeba paliva
+4.7 1/100 km
+31 G Provozní hmotnost
+1435 kg
+DALŠÍ ÚŘEDNÍ ZÁZNAMY
+32 F.1 Největši technicky přípustná celková hmotnost
+1960 kg
+Vozidlo splňuje požadavky směrnice 2007/46/ES.
+33 N Největší technicky připustná hmotnost pfipadajici na nápravu
+1: 1030/2:970
+Vozidlo je vybaveno systémem monitorování tlaku v pneumatikách.
+Vozidlo je vybaveno systémem Start-Stop.
+2000 / 3000 kg
+Vozidlo je vybaveno systémem nouzového brzdění.
+34 F.3 Největši technicky připustná hmotnost jízdní soupravy
+3500 kg
+35 Největši technicky připustná hmotnost připojeného vozidla
+ZÁZNAMY O SCHVALOVACÍCH PROHLÍDKÁCH
+0.1 brzděného:
+1500 kg
+0.2 nebrzděného:
+700 kg
+1. Datum:
+14.07.2022
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+BRZDY
+2. Datum:
+14.07.2024
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+36 EU/ES č.
+13H
+3. Datum:
+14.07.2026
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+37.1
+Provozní
+ÁNO
+37.4
+Nádzová
+ÁNO
+4. Datum:
+14.07.2028
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+37.2
+Parkovaci
+ANO
+37.5
+ABS
+ÁNO
+5. Datum:
+14.07.2030
+Výsledek:
+VYHOVUJE
+Podpis / Razitko:
+37.3 Odlehčovaci
+NE
+6. Datum:
+Výsledek:
+Podpis / Razitko:
+NÁPRAVY
+SPOJENÉ
+39 L Počet náprav
+2
+, z toho poháněných:
+1. ANO
+2. NE
+3. NE
+4. NE
+40 M Rozvor náprav
+2636 mm

@@ -1,0 +1,952 @@
+{
+    "document_id": "790d3a62-3db9-4f56-9931-e78db01afc38",
+    "source_filename": "testovaci dokument CZ 1.png",
+    "created_at": "2026-07-17T23:05:52",
+    "document": {
+        "is_technical_document": true,
+        "document_type": "VEHICLE_TECHNICAL_CERTIFICATE",
+        "confidence": 0.8,
+        "matched_keywords": [
+            "VOZIDLO",
+            "VIN",
+            "ZNAČKA",
+            "ZNACKA",
+            "MOTOR A PREVODOVKA",
+            "ROZMERY A HMOTNOSTI"
+        ]
+    },
+    "vehicle": {
+        "vin": "TMBLJ7NP6M7054321",
+        "registration_plate": null,
+        "brand": "235/45 R18 98V",
+        "model": "Obchodni název",
+        "first_registration_date": null,
+        "first_registration_year": null,
+        "validation": {
+            "vin": {
+                "valid": true,
+                "length_valid": true,
+                "characters_valid": true,
+                "error": null
+            },
+            "vin_global_value": "TMBLJ7NP6M7054321",
+            "vin_contextual_value": "TMBLJ7NP6M7054321",
+            "vin_double_check_passed": true
+        },
+        "extraction_details": {
+            "registration_plate": {
+                "value": null,
+                "confidence": null,
+                "method": "not_found",
+                "source_text": null
+            },
+            "brand": {
+                "value": "235/45 R18 98V",
+                "confidence": 0.9997664093971252,
+                "method": "preceding_line_ranked",
+                "source_text": "235/45 R18 98V"
+            },
+            "model": {
+                "value": "Obchodni název",
+                "confidence": 0.9683335423469543,
+                "method": "same_line",
+                "source_text": "5 D.3 Obchodni název"
+            },
+            "first_registration": {
+                "value": null,
+                "confidence": null,
+                "method": "not_found",
+                "source_text": null
+            },
+            "vin_contextual": {
+                "value": "TMBLJ7NP6M7054321",
+                "confidence": 0.9999629855155945,
+                "source_text": "TMBLJ7NP6M7054321",
+                "method": "contextual_vin"
+            }
+        }
+    },
+    "manual_review": {
+        "required": true,
+        "status": "manual_review",
+        "reasons": [
+            "Registračná značka nebola nájdená.",
+            "Rok prvej registrácie nebol nájdený."
+        ]
+    },
+    "raw_ocr_text": "DEMO DOKUMENT - VZOR NA TESTOVÁNÍ OCR\nNEJEDNÁ SE O PRAVÝ ÚŘEDNÍ DOKLAD\nVOZIDLO\n41 Rozměr a druh pneumatik na nápravě / zdvojení\n1 Druh\nOSOBNÍ AUTOMOBIL\nCZ\n1.\n235/45 R18 98V\n2 Kategorie\nM1\n3 EVIN\nTMBLJ7NP6M7054321\n2.\n235/45 R18 98V\n4 D.1 Značka\nŠKODA\n3.\n-/NE\n5 D.3 Obchodni název\nSUPERB\n4.\n-/NE\n6 D.2 Typ / varianta / verze\n3V3 / L&K / 2.0 TDI\n42 Rozmér ráfkú na nápravě\n9 Výrobce vozidla (podvozku)\nŠKODA AUTO a.s., CZ\n1.\n7.5Jx18 ET44\n10 K Čislo schválení typu\ne8*2007/46*0351*08\n2.\n7.5Jx18 ET44\n11 Datum schválení typu\n15.02.2021\n3.\nMOTOR A PŘEVODOVKA\n4.\n12 Výrobce motoru\nŠKODA AUTO a.s., CZ\n43 T Najvětši konstrukčni rýchlost vozidla\n233 km-h1\n13 P.5 Identifikační čislo motoru (typ)\nDTUA\nSPŘÁVAJÍCÍ ZAŘÍZENÍ\n14 P.1 Zdvihový objem válcú\n1968 cm³\n15 Katalyzátor\nÁNO\n44.1 Trida\nA50-X\n16 P.2/P.4 Největši výkon motoru / otáčky\n110.00\nkW/\n3500 min1\n44.2 Značka\nWESTFALIA\n17 P.3 Druh paliva / zdroj energie\nNAFTA\n44.3 Typ\n312 157\n19 Q Výkon /hmotnost (kW/kg)\n0.073 kW/kg\n45 Schvalovaci značka\ne13 00-1234\n20 Převodovka / počet stupňú\nAUTOMATICKÁ / 7\n46.1-3 Největši technicky připustná hmotnost v bodě spojeni\nKAROSERIE (NÁDSTAVBA)\nsvislé zatižení\n85 kg\nvodorovné zatižení\n85 kg\ntočivý moment\n- Nm\n21 Druh (typ)\nLIFTBACK\nEMISE ZVUKU\n22 R Barva\nMODRÁ METALÍZA\nCZ\n47 EU/ES č.\n51-03\n23 Výrobce\nŠKODA AUTO a.s., CZ\n48.1-3 Hladina vnějšiho hluku vozidla\n24 Výrobnrí čislo\nU.1 ve stavu stání\n90.0 dB(A)\nU.2 při otáčkách\n3750 min-1\n25.1 S.1 Počet mist k sezení / z toho nouzových\n5/0\nU.3 za jizdy\n72.0 dB(A)\n25.2 S.2 Počet mist k stáni\n0\n25.3 Počet lúžek\n0\nEMISIE A SPOTŘEBA\n26 Zatíženi strechy\n75 kg\n49 V.9 Směrnice ES/ES č.\n715/2007*2018/1832AP (EURO 6d)\n27 Objem nákladového prostoru\n· m³\n50 Spotřeba paliva / energie\n28 W Objem palivové nádrže\n66.01\n51.1 V.1 CO\n0.0015 g-km^{\n51.2 V.2 HC\n0.0100 g-km-³\nROZMĚRY A HMOTNOSTI\n51.3 V.3 NOx\n0.0220 g-km^-1\n51.4\nV.4\nHC+NOx\n0.0300 g-km-¹\n29 Celkové rozměry\nd:\n4869 mm,\n5:\n1864mm,\nv:\n1471mm\n51.5 V.5 Částice\n0.0004 g-km-³\n51.6\nV.6\nKorekčni souč. absorpce\n0.72 m\n30 Rozměry ložné plochy\nd:\n- mm,\nŠ:\n- mm,\nv:\n- mm\n51.7 V.7 CO₂\n128 g-km-1\n51.8\nV.8 Spotřeba paliva\n4.9 1/100 km\n31 G Provozmí hmotnost\n1580 kg\nDALŠÍ ÚŘEDNÍ ZÁZNAMY\n32 F.1 Největši technicky připustná celková hmotnost\n2160 kg\nVozidlo splñuje požadavky směrnice 2007/46/ES\n33 N Největši technicky přípustná hmotnost připadajici na nápravy\nVozidlo je vybaveno systémem monitorováni tlaku v pneumatikách.\n1:\n1100/2:1120\nVozidlo je vybaveno systémem Start-Stop\n2220 / 3000 kg\n34 F.3 Největši technicky připustná hmotnost jízdnni soupravy\n2000 kg\n35 Nejvētši technicky připustná hmotnost připojeného vozidla\nZÁZNAMY O SCHVALOVACÍCH PROHLÍDKÁCH\n0.1 brzdêného:\n2000 kg\nO.2 nebrzdéného:\n750 kg\n1. Datum:\n10.03.2022\nVýsledok:\nVYHOVUJE\nPodpis / Razitko:\nBRZDY\n2. Datum:\n10.03.2024\nVýsledok:\nVYHOVUJE\nPodpis / Razitko:\n36 EU/ES č.\n13H\n3. Datum:\n10.03.2026\nVýsledek:\nVYHOVUJE\nPodpis / Razitko:\n37.1 Provožoni\nÁNO\n37.4 Nouzová\nÁNO\n4. Datum:\n10.03.2028\nVýsledok:\nVYHOVUJE\nPodpis / Razitko:\n37.2 Parkovací\nÁNO\n37.5 ABS\nÁNO\n37.3 Odlehčovaci\n5. Datum:\n10.03.2030\nVýsledek:\nVYHOVUJE\nPodpis / Razitko:\nNE\nNÁPRAVY\nDISKOVÁ\n6. Datum:\nVýsledek:\nPodpis / Razitko:\n39 L Počet náprav\n2\n, z toho poháněných:\n1. ÁNO\n2. NE\n3. NE\n4. NE\n40 M Rozvor náoray\n2841 mm",
+    "ocr_lines": [
+        {
+            "text": "DEMO DOKUMENT - VZOR NA TESTOVÁNÍ OCR",
+            "confidence": 0.9897469282150269
+        },
+        {
+            "text": "NEJEDNÁ SE O PRAVÝ ÚŘEDNÍ DOKLAD",
+            "confidence": 0.9878275990486145
+        },
+        {
+            "text": "VOZIDLO",
+            "confidence": 0.9988687634468079
+        },
+        {
+            "text": "41 Rozměr a druh pneumatik na nápravě / zdvojení",
+            "confidence": 0.9818320274353027
+        },
+        {
+            "text": "1 Druh",
+            "confidence": 0.9996797442436218
+        },
+        {
+            "text": "OSOBNÍ AUTOMOBIL",
+            "confidence": 0.9940775632858276
+        },
+        {
+            "text": "CZ",
+            "confidence": 0.9954469203948975
+        },
+        {
+            "text": "1.",
+            "confidence": 0.9992974400520325
+        },
+        {
+            "text": "235/45 R18 98V",
+            "confidence": 0.999943196773529
+        },
+        {
+            "text": "2 Kategorie",
+            "confidence": 0.9999004602432251
+        },
+        {
+            "text": "M1",
+            "confidence": 0.9991656541824341
+        },
+        {
+            "text": "3 EVIN",
+            "confidence": 0.9964902997016907
+        },
+        {
+            "text": "TMBLJ7NP6M7054321",
+            "confidence": 0.9999629855155945
+        },
+        {
+            "text": "2.",
+            "confidence": 0.9997673034667969
+        },
+        {
+            "text": "235/45 R18 98V",
+            "confidence": 0.9997664093971252
+        },
+        {
+            "text": "4 D.1 Značka",
+            "confidence": 0.9701664447784424
+        },
+        {
+            "text": "ŠKODA",
+            "confidence": 0.9982854723930359
+        },
+        {
+            "text": "3.",
+            "confidence": 0.9996044635772705
+        },
+        {
+            "text": "-/NE",
+            "confidence": 0.9943730235099792
+        },
+        {
+            "text": "5 D.3 Obchodni název",
+            "confidence": 0.9683335423469543
+        },
+        {
+            "text": "SUPERB",
+            "confidence": 0.9999311566352844
+        },
+        {
+            "text": "4.",
+            "confidence": 0.9999284744262695
+        },
+        {
+            "text": "-/NE",
+            "confidence": 0.9940032362937927
+        },
+        {
+            "text": "6 D.2 Typ / varianta / verze",
+            "confidence": 0.9375811815261841
+        },
+        {
+            "text": "3V3 / L&K / 2.0 TDI",
+            "confidence": 0.9583317637443542
+        },
+        {
+            "text": "42 Rozmér ráfkú na nápravě",
+            "confidence": 0.9707480072975159
+        },
+        {
+            "text": "9 Výrobce vozidla (podvozku)",
+            "confidence": 0.9914291501045227
+        },
+        {
+            "text": "ŠKODA AUTO a.s., CZ",
+            "confidence": 0.9872995615005493
+        },
+        {
+            "text": "1.",
+            "confidence": 0.9997140169143677
+        },
+        {
+            "text": "7.5Jx18 ET44",
+            "confidence": 0.9719948768615723
+        },
+        {
+            "text": "10 K Čislo schválení typu",
+            "confidence": 0.9744778275489807
+        },
+        {
+            "text": "e8*2007/46*0351*08",
+            "confidence": 0.9940118789672852
+        },
+        {
+            "text": "2.",
+            "confidence": 0.9993807077407837
+        },
+        {
+            "text": "7.5Jx18 ET44",
+            "confidence": 0.9969556331634521
+        },
+        {
+            "text": "11 Datum schválení typu",
+            "confidence": 0.9816852807998657
+        },
+        {
+            "text": "15.02.2021",
+            "confidence": 0.9999944567680359
+        },
+        {
+            "text": "3.",
+            "confidence": 0.9997731447219849
+        },
+        {
+            "text": "MOTOR A PŘEVODOVKA",
+            "confidence": 0.9964709877967834
+        },
+        {
+            "text": "4.",
+            "confidence": 0.9999393820762634
+        },
+        {
+            "text": "12 Výrobce motoru",
+            "confidence": 0.9747225642204285
+        },
+        {
+            "text": "ŠKODA AUTO a.s., CZ",
+            "confidence": 0.9846018552780151
+        },
+        {
+            "text": "43 T Najvětši konstrukčni rýchlost vozidla",
+            "confidence": 0.973138689994812
+        },
+        {
+            "text": "233 km-h1",
+            "confidence": 0.9011304378509521
+        },
+        {
+            "text": "13 P.5 Identifikační čislo motoru (typ)",
+            "confidence": 0.9924311637878418
+        },
+        {
+            "text": "DTUA",
+            "confidence": 0.9999372959136963
+        },
+        {
+            "text": "SPŘÁVAJÍCÍ ZAŘÍZENÍ",
+            "confidence": 0.8906769156455994
+        },
+        {
+            "text": "14 P.1 Zdvihový objem válcú",
+            "confidence": 0.9624298214912415
+        },
+        {
+            "text": "1968 cm³",
+            "confidence": 0.979478120803833
+        },
+        {
+            "text": "15 Katalyzátor",
+            "confidence": 0.9994813203811646
+        },
+        {
+            "text": "ÁNO",
+            "confidence": 0.8201596140861511
+        },
+        {
+            "text": "44.1 Trida",
+            "confidence": 0.960041880607605
+        },
+        {
+            "text": "A50-X",
+            "confidence": 0.9999450445175171
+        },
+        {
+            "text": "16 P.2/P.4 Největši výkon motoru / otáčky",
+            "confidence": 0.9699156284332275
+        },
+        {
+            "text": "110.00",
+            "confidence": 0.9999892711639404
+        },
+        {
+            "text": "kW/",
+            "confidence": 0.9933204650878906
+        },
+        {
+            "text": "3500 min1",
+            "confidence": 0.9518735408782959
+        },
+        {
+            "text": "44.2 Značka",
+            "confidence": 0.9571559429168701
+        },
+        {
+            "text": "WESTFALIA",
+            "confidence": 0.9999793171882629
+        },
+        {
+            "text": "17 P.3 Druh paliva / zdroj energie",
+            "confidence": 0.980352520942688
+        },
+        {
+            "text": "NAFTA",
+            "confidence": 0.9999907612800598
+        },
+        {
+            "text": "44.3 Typ",
+            "confidence": 0.9934215545654297
+        },
+        {
+            "text": "312 157",
+            "confidence": 0.9980381727218628
+        },
+        {
+            "text": "19 Q Výkon /hmotnost (kW/kg)",
+            "confidence": 0.9797221422195435
+        },
+        {
+            "text": "0.073 kW/kg",
+            "confidence": 0.9996387958526611
+        },
+        {
+            "text": "45 Schvalovaci značka",
+            "confidence": 0.9788705706596375
+        },
+        {
+            "text": "e13 00-1234",
+            "confidence": 0.999837338924408
+        },
+        {
+            "text": "20 Převodovka / počet stupňú",
+            "confidence": 0.9495360255241394
+        },
+        {
+            "text": "AUTOMATICKÁ / 7",
+            "confidence": 0.9945075511932373
+        },
+        {
+            "text": "46.1-3 Největši technicky připustná hmotnost v bodě spojeni",
+            "confidence": 0.9703460335731506
+        },
+        {
+            "text": "KAROSERIE (NÁDSTAVBA)",
+            "confidence": 0.999758780002594
+        },
+        {
+            "text": "svislé zatižení",
+            "confidence": 0.9733130931854248
+        },
+        {
+            "text": "85 kg",
+            "confidence": 0.9996562004089355
+        },
+        {
+            "text": "vodorovné zatižení",
+            "confidence": 0.9573384523391724
+        },
+        {
+            "text": "85 kg",
+            "confidence": 0.9994663000106812
+        },
+        {
+            "text": "točivý moment",
+            "confidence": 0.9968820214271545
+        },
+        {
+            "text": "- Nm",
+            "confidence": 0.9051074981689453
+        },
+        {
+            "text": "21 Druh (typ)",
+            "confidence": 0.9998317360877991
+        },
+        {
+            "text": "LIFTBACK",
+            "confidence": 0.9999821186065674
+        },
+        {
+            "text": "EMISE ZVUKU",
+            "confidence": 0.9984180331230164
+        },
+        {
+            "text": "22 R Barva",
+            "confidence": 0.9876347780227661
+        },
+        {
+            "text": "MODRÁ METALÍZA",
+            "confidence": 0.9995643496513367
+        },
+        {
+            "text": "CZ",
+            "confidence": 0.9943158626556396
+        },
+        {
+            "text": "47 EU/ES č.",
+            "confidence": 0.9323413968086243
+        },
+        {
+            "text": "51-03",
+            "confidence": 0.9999784231185913
+        },
+        {
+            "text": "23 Výrobce",
+            "confidence": 0.9961897730827332
+        },
+        {
+            "text": "ŠKODA AUTO a.s., CZ",
+            "confidence": 0.9835382699966431
+        },
+        {
+            "text": "48.1-3 Hladina vnějšiho hluku vozidla",
+            "confidence": 0.9827128052711487
+        },
+        {
+            "text": "24 Výrobnrí čislo",
+            "confidence": 0.9452364444732666
+        },
+        {
+            "text": "U.1 ve stavu stání",
+            "confidence": 0.9747090935707092
+        },
+        {
+            "text": "90.0 dB(A)",
+            "confidence": 0.9997072219848633
+        },
+        {
+            "text": "U.2 při otáčkách",
+            "confidence": 0.9717614650726318
+        },
+        {
+            "text": "3750 min-1",
+            "confidence": 0.9294646382331848
+        },
+        {
+            "text": "25.1 S.1 Počet mist k sezení / z toho nouzových",
+            "confidence": 0.982966959476471
+        },
+        {
+            "text": "5/0",
+            "confidence": 0.9988272786140442
+        },
+        {
+            "text": "U.3 za jizdy",
+            "confidence": 0.9869868159294128
+        },
+        {
+            "text": "72.0 dB(A)",
+            "confidence": 0.9996989369392395
+        },
+        {
+            "text": "25.2 S.2 Počet mist k stáni",
+            "confidence": 0.9982852935791016
+        },
+        {
+            "text": "0",
+            "confidence": 0.9997040629386902
+        },
+        {
+            "text": "25.3 Počet lúžek",
+            "confidence": 0.9676976203918457
+        },
+        {
+            "text": "0",
+            "confidence": 0.9997472167015076
+        },
+        {
+            "text": "EMISIE A SPOTŘEBA",
+            "confidence": 0.9928606748580933
+        },
+        {
+            "text": "26 Zatíženi strechy",
+            "confidence": 0.9679718017578125
+        },
+        {
+            "text": "75 kg",
+            "confidence": 0.9984418749809265
+        },
+        {
+            "text": "49 V.9 Směrnice ES/ES č.",
+            "confidence": 0.9789867401123047
+        },
+        {
+            "text": "715/2007*2018/1832AP (EURO 6d)",
+            "confidence": 0.9969170689582825
+        },
+        {
+            "text": "27 Objem nákladového prostoru",
+            "confidence": 0.9980520009994507
+        },
+        {
+            "text": "· m³",
+            "confidence": 0.5880393981933594
+        },
+        {
+            "text": "50 Spotřeba paliva / energie",
+            "confidence": 0.9692085385322571
+        },
+        {
+            "text": "28 W Objem palivové nádrže",
+            "confidence": 0.9921680092811584
+        },
+        {
+            "text": "66.01",
+            "confidence": 0.9444199800491333
+        },
+        {
+            "text": "51.1 V.1 CO",
+            "confidence": 0.9981383681297302
+        },
+        {
+            "text": "0.0015 g-km^{",
+            "confidence": 0.9051378965377808
+        },
+        {
+            "text": "51.2 V.2 HC",
+            "confidence": 0.9997847080230713
+        },
+        {
+            "text": "0.0100 g-km-³",
+            "confidence": 0.9111731052398682
+        },
+        {
+            "text": "ROZMĚRY A HMOTNOSTI",
+            "confidence": 0.974655032157898
+        },
+        {
+            "text": "51.3 V.3 NOx",
+            "confidence": 0.997914731502533
+        },
+        {
+            "text": "0.0220 g-km^-1",
+            "confidence": 0.8780611157417297
+        },
+        {
+            "text": "51.4",
+            "confidence": 0.9999841451644897
+        },
+        {
+            "text": "V.4",
+            "confidence": 0.9994980692863464
+        },
+        {
+            "text": "HC+NOx",
+            "confidence": 0.9994253516197205
+        },
+        {
+            "text": "0.0300 g-km-¹",
+            "confidence": 0.8814471364021301
+        },
+        {
+            "text": "29 Celkové rozměry",
+            "confidence": 0.9919859766960144
+        },
+        {
+            "text": "d:",
+            "confidence": 0.9973134994506836
+        },
+        {
+            "text": "4869 mm,",
+            "confidence": 0.9961681962013245
+        },
+        {
+            "text": "5:",
+            "confidence": 0.6772229671478271
+        },
+        {
+            "text": "1864mm,",
+            "confidence": 0.9995201826095581
+        },
+        {
+            "text": "v:",
+            "confidence": 0.9801482558250427
+        },
+        {
+            "text": "1471mm",
+            "confidence": 0.9999876022338867
+        },
+        {
+            "text": "51.5 V.5 Částice",
+            "confidence": 0.9793238639831543
+        },
+        {
+            "text": "0.0004 g-km-³",
+            "confidence": 0.905339777469635
+        },
+        {
+            "text": "51.6",
+            "confidence": 0.9999578595161438
+        },
+        {
+            "text": "V.6",
+            "confidence": 0.9991251826286316
+        },
+        {
+            "text": "Korekčni souč. absorpce",
+            "confidence": 0.9594612121582031
+        },
+        {
+            "text": "0.72 m",
+            "confidence": 0.9753796458244324
+        },
+        {
+            "text": "30 Rozměry ložné plochy",
+            "confidence": 0.9946689605712891
+        },
+        {
+            "text": "d:",
+            "confidence": 0.9991150498390198
+        },
+        {
+            "text": "- mm,",
+            "confidence": 0.9830540418624878
+        },
+        {
+            "text": "Š:",
+            "confidence": 0.6772580146789551
+        },
+        {
+            "text": "- mm,",
+            "confidence": 0.9591317176818848
+        },
+        {
+            "text": "v:",
+            "confidence": 0.9593305587768555
+        },
+        {
+            "text": "- mm",
+            "confidence": 0.9254870414733887
+        },
+        {
+            "text": "51.7 V.7 CO₂",
+            "confidence": 0.938641369342804
+        },
+        {
+            "text": "128 g-km-1",
+            "confidence": 0.8368332982063293
+        },
+        {
+            "text": "51.8",
+            "confidence": 0.9999873042106628
+        },
+        {
+            "text": "V.8 Spotřeba paliva",
+            "confidence": 0.9864714741706848
+        },
+        {
+            "text": "4.9 1/100 km",
+            "confidence": 0.927010715007782
+        },
+        {
+            "text": "31 G Provozmí hmotnost",
+            "confidence": 0.9587109088897705
+        },
+        {
+            "text": "1580 kg",
+            "confidence": 0.9989994764328003
+        },
+        {
+            "text": "DALŠÍ ÚŘEDNÍ ZÁZNAMY",
+            "confidence": 0.9677689671516418
+        },
+        {
+            "text": "32 F.1 Největši technicky připustná celková hmotnost",
+            "confidence": 0.9690230488777161
+        },
+        {
+            "text": "2160 kg",
+            "confidence": 0.9986793398857117
+        },
+        {
+            "text": "Vozidlo splñuje požadavky směrnice 2007/46/ES",
+            "confidence": 0.9942102432250977
+        },
+        {
+            "text": "33 N Největši technicky přípustná hmotnost připadajici na nápravy",
+            "confidence": 0.9621952772140503
+        },
+        {
+            "text": "Vozidlo je vybaveno systémem monitorováni tlaku v pneumatikách.",
+            "confidence": 0.9836016893386841
+        },
+        {
+            "text": "1:",
+            "confidence": 0.9882710576057434
+        },
+        {
+            "text": "1100/2:1120",
+            "confidence": 0.9994798302650452
+        },
+        {
+            "text": "Vozidlo je vybaveno systémem Start-Stop",
+            "confidence": 0.9970709681510925
+        },
+        {
+            "text": "2220 / 3000 kg",
+            "confidence": 0.9589827656745911
+        },
+        {
+            "text": "34 F.3 Největši technicky připustná hmotnost jízdnni soupravy",
+            "confidence": 0.9761512279510498
+        },
+        {
+            "text": "2000 kg",
+            "confidence": 0.999175488948822
+        },
+        {
+            "text": "35 Nejvētši technicky připustná hmotnost připojeného vozidla",
+            "confidence": 0.9730827212333679
+        },
+        {
+            "text": "ZÁZNAMY O SCHVALOVACÍCH PROHLÍDKÁCH",
+            "confidence": 0.9992128610610962
+        },
+        {
+            "text": "0.1 brzdêného:",
+            "confidence": 0.9687434434890747
+        },
+        {
+            "text": "2000 kg",
+            "confidence": 0.9304150938987732
+        },
+        {
+            "text": "O.2 nebrzdéného:",
+            "confidence": 0.9813705682754517
+        },
+        {
+            "text": "750 kg",
+            "confidence": 0.9989827275276184
+        },
+        {
+            "text": "1. Datum:",
+            "confidence": 0.9992678165435791
+        },
+        {
+            "text": "10.03.2022",
+            "confidence": 0.9999755024909973
+        },
+        {
+            "text": "Výsledok:",
+            "confidence": 0.9931385517120361
+        },
+        {
+            "text": "VYHOVUJE",
+            "confidence": 0.9999447464942932
+        },
+        {
+            "text": "Podpis / Razitko:",
+            "confidence": 0.9743565917015076
+        },
+        {
+            "text": "BRZDY",
+            "confidence": 0.9999929666519165
+        },
+        {
+            "text": "2. Datum:",
+            "confidence": 0.9993967413902283
+        },
+        {
+            "text": "10.03.2024",
+            "confidence": 0.9999853372573853
+        },
+        {
+            "text": "Výsledok:",
+            "confidence": 0.9932070970535278
+        },
+        {
+            "text": "VYHOVUJE",
+            "confidence": 0.9999587535858154
+        },
+        {
+            "text": "Podpis / Razitko:",
+            "confidence": 0.9777041077613831
+        },
+        {
+            "text": "36 EU/ES č.",
+            "confidence": 0.9006040692329407
+        },
+        {
+            "text": "13H",
+            "confidence": 0.9999935030937195
+        },
+        {
+            "text": "3. Datum:",
+            "confidence": 0.9980785846710205
+        },
+        {
+            "text": "10.03.2026",
+            "confidence": 0.9999762773513794
+        },
+        {
+            "text": "Výsledek:",
+            "confidence": 0.9923809766769409
+        },
+        {
+            "text": "VYHOVUJE",
+            "confidence": 0.9999701976776123
+        },
+        {
+            "text": "Podpis / Razitko:",
+            "confidence": 0.9656944274902344
+        },
+        {
+            "text": "37.1 Provožoni",
+            "confidence": 0.9611932039260864
+        },
+        {
+            "text": "ÁNO",
+            "confidence": 0.9353978037834167
+        },
+        {
+            "text": "37.4 Nouzová",
+            "confidence": 0.9995622038841248
+        },
+        {
+            "text": "ÁNO",
+            "confidence": 0.993830680847168
+        },
+        {
+            "text": "4. Datum:",
+            "confidence": 0.9980863928794861
+        },
+        {
+            "text": "10.03.2028",
+            "confidence": 0.9999912977218628
+        },
+        {
+            "text": "Výsledok:",
+            "confidence": 0.9928340911865234
+        },
+        {
+            "text": "VYHOVUJE",
+            "confidence": 0.9999507069587708
+        },
+        {
+            "text": "Podpis / Razitko:",
+            "confidence": 0.9816974401473999
+        },
+        {
+            "text": "37.2 Parkovací",
+            "confidence": 0.9813858866691589
+        },
+        {
+            "text": "ÁNO",
+            "confidence": 0.9790158271789551
+        },
+        {
+            "text": "37.5 ABS",
+            "confidence": 0.9996205568313599
+        },
+        {
+            "text": "ÁNO",
+            "confidence": 0.9817907214164734
+        },
+        {
+            "text": "37.3 Odlehčovaci",
+            "confidence": 0.997024655342102
+        },
+        {
+            "text": "5. Datum:",
+            "confidence": 0.9998406171798706
+        },
+        {
+            "text": "10.03.2030",
+            "confidence": 0.999986469745636
+        },
+        {
+            "text": "Výsledek:",
+            "confidence": 0.9870777130126953
+        },
+        {
+            "text": "VYHOVUJE",
+            "confidence": 0.9999610185623169
+        },
+        {
+            "text": "Podpis / Razitko:",
+            "confidence": 0.969982385635376
+        },
+        {
+            "text": "NE",
+            "confidence": 0.9999800324440002
+        },
+        {
+            "text": "NÁPRAVY",
+            "confidence": 0.999849259853363
+        },
+        {
+            "text": "DISKOVÁ",
+            "confidence": 0.9993797540664673
+        },
+        {
+            "text": "6. Datum:",
+            "confidence": 0.9994122982025146
+        },
+        {
+            "text": "Výsledek:",
+            "confidence": 0.9381949305534363
+        },
+        {
+            "text": "Podpis / Razitko:",
+            "confidence": 0.994399905204773
+        },
+        {
+            "text": "39 L Počet náprav",
+            "confidence": 0.9988393187522888
+        },
+        {
+            "text": "2",
+            "confidence": 0.9999964237213135
+        },
+        {
+            "text": ", z toho poháněných:",
+            "confidence": 0.967448353767395
+        },
+        {
+            "text": "1. ÁNO",
+            "confidence": 0.9675529599189758
+        },
+        {
+            "text": "2. NE",
+            "confidence": 0.9766395688056946
+        },
+        {
+            "text": "3. NE",
+            "confidence": 0.9853408932685852
+        },
+        {
+            "text": "4. NE",
+            "confidence": 0.9914337992668152
+        },
+        {
+            "text": "40 M Rozvor náoray",
+            "confidence": 0.9580943584442139
+        },
+        {
+            "text": "2841 mm",
+            "confidence": 0.9626612067222595
+        }
+    ]
+}

@@ -1,0 +1,654 @@
+{
+    "document_id": "961a5be5-6565-410b-972d-ba24fa77a6e5",
+    "source_filename": "technicky_preukaz.jpg",
+    "created_at": "2026-07-17T13:24:11",
+    "document": {
+        "is_technical_document": true,
+        "document_type": "VEHICLE_TECHNICAL_CERTIFICATE",
+        "confidence": 1.0,
+        "matched_keywords": [
+            "VOZIDLO",
+            "VIN",
+            "KATEGÓRIA",
+            "KATEGORIA",
+            "ZNAČKA",
+            "ZNACKA",
+            "OBCHODNÝ NÁZOV",
+            "OBCHODNY NAZOV",
+            "MOTOR A PREVODOVKA",
+            "ROZMERY A HMOTNOSTI"
+        ]
+    },
+    "vehicle": {
+        "vin": "EEUEHK13420142016",
+        "registration_plate": null,
+        "brand": "Ninja 650 ABS",
+        "model": "Ninja 650 ABS",
+        "first_registration_date": null,
+        "first_registration_year": null,
+        "validation": {
+            "vin": {
+                "valid": true,
+                "length_valid": true,
+                "characters_valid": true,
+                "error": null
+            },
+            "vin_global_value": "EEUEHK13420142016",
+            "vin_contextual_value": null,
+            "vin_double_check_passed": false
+        },
+        "extraction_details": {
+            "registration_plate": {
+                "value": null,
+                "confidence": null,
+                "method": "not_found",
+                "source_text": null
+            },
+            "brand": {
+                "value": "Ninja 650 ABS",
+                "confidence": 0.9999704360961914,
+                "method": "following_line_ranked",
+                "source_text": "Ninja 650 ABS"
+            },
+            "model": {
+                "value": "Ninja 650 ABS",
+                "confidence": 0.9999704360961914,
+                "method": "following_line_ranked",
+                "source_text": "Ninja 650 ABS"
+            },
+            "first_registration": {
+                "value": "chodný názov",
+                "confidence": 0.9762046933174133,
+                "method": "same_line",
+                "source_text": "5 D.3 Obchodný názov"
+            }
+        }
+    },
+    "manual_review": {
+        "required": true,
+        "status": "manual_review",
+        "reasons": [
+            "Registračná značka nebola nájdená.",
+            "Rok prvej registrácie nebol nájdený."
+        ]
+    },
+    "raw_ocr_text": "41 Rozmer a druh pneumatík na náprave / zdvojená\nVOZIDLO\n1. 120/70ZR17 M/CNorm,40,U,225kPa/NIE\nMOTOCYKEL\n1 Druh\n2. 160/60ZR17 M/CNorm,63,U,250kPa/NIE\nL3e-A2\n3 E VINJKAEX650KKDA24273\n2 J Kategória\n3.-/NIE\nKAWASAKI\n4 D.1 Značka\n4./NIE\n5 D.3 Obchodný názov\nNinja 650 ABS\n42 Rozmer ráfikov na náprave\nEX650KA2/KA2/X\n6-8 D.2 Typ / variant/ verzia\n1. J17M/CxMT3,50\nKAWASAKI HEAVY IND. LTD.,JPN\n9 Výrobca vozidla (podvozku)\n2. J17M/CxMT4,50\ne1*168/2013*00040*01\n10 K Čislo typového schválenia EÚ\n3.\n24.5.2017\n11 Dátum typového schválenia EU\n4.\nMOTOR A PREVODOVKA\n180m.h1\nKAWASAKI HEAVY IND. LTD.,JPN\n43 T Najväčšia konštrukčná rýchlosf vozidla\n12 Výrobca motora\nSPÁJACIE ZARIADENIE\nER650AE\n13 P.5 Identifikačné čislo motora (typ)\n649.0m³15 Katalyzátor\nKAT\n44.1 Trieda\n14 P.1 Zdvihový objem valcov\n35.00\nkW/\n8000hin{1}\n44.2 Značka\n16-17 P.2/P.4 Najväčší výkon motora / otáčky\nBENZÍN\n44.3 Typ\n18 P.3 Druh paliva / zdroj energie\n0.180W.kg1\n45 Schvalovacia značka\n19 Q Výkon / hmotnost (kat. L)\nMT/6\n46.1-3 Najväčšia technicky prípustná hmotnost v bode spojenia\n20 Prevodovka / počet stupňov\n-kg točnica\n-kg\nhorný záves\nkg spodný záves\nKAROSÉRIA (NADSTAVBA)\nMOTOCYKEL\nEMISIE ZVUKU\n21 Druh (typ)\n47 EÚ/EHK 41-04\nZELENÁ\n22 R Farba\n23 Výrobca KAWASAKI HEAVY IND. LTD.,JPN\n48.1-3 Hladina vonkajšieho zvuku vozidla\nU.2 pri otáčkach\n4000min1\nU.1 stojaceho\n90.0dB(A)\n24 Výrobné číslo\nU.3 za jazdy\n71.0B(A)\n210\n25.1 S.1 Počet miest na sedenie / z toho núdzových\nEMISIE A SPOTREBA\n0\n25.3 Počet lôžok 0\n25.2 S.2 Počet miest na státie\n-kg\n49 V.9 Emisie EÚ/EHK 134/2014*2016/1824A1 (EURO 4)\n26 Zafaženie strechy\nm³\n50 Dymivost EÚ/EHK\n27 Objem skrine - cisterny\n15.0\n51.1 V.1 CO 0.3110\ng.km-11.2 V.2 HC 0.0460\ng.km-1\n28 W Objem palivovej nádrže\ng.km\n51.3 V.3 NOx\n0.0360 g.km-51.4 V.4 HC+NOx\nROZMERY A HMOTNOSTI\n1135mm\n51.5 V.5 Častice\n51.6 V.6 Kor. súčinitel absorpcie\nd:\n2055mm, š:\n740mm,\nV:\n29 Celkové rozmery\n51.7 V.7 CO2\n105g.kml 51.8 V.8 Spotreba paliva\n4.31.100 km1\nd:\n-mm, š:\nmm\n30 Rozmery ložnej plochy\n268kg\nDALŠIE ÚRADNÉ ZÁZNAMY\n31 G Prevádzková hmotnost\n393kg\n32 F.1 Najvačšia technicky prípustná celková hmotnost\n33 N Najväčšia technicky pripustná hmotnost pripadajúca na nápravu 1. / 2. / 3. / 4.\n140/270kg\n0kg\n34 F.3 Najväčšia technicky prípustná hmotnost jazdnej súpravy\n35 Najväčšia technicky pripustná hmotnost prípojného vozidla\n0kg\n0kg\n0.1 brzdeného:\nO.2 nebrzdeného:\nBRZDY\n3/2014\n36 EÚ/EHK\nÁNO\n37.4 Núdzová\nNIE\n37.1 Prevádzková\nNIE\n37.5 ABS ÁNO\n37.2 Parkovacia\nNIE\n37.3 Odlahčovacia\nNÁPRAVY\nDISKOVÉ\n38 Druh kolies\n2\n, poháňané nápravy: 1. NIE 2. ÁNO. NIE 4. NIE\n39 L Počet náprav\n1410\n40 M Rázvor [mm]",
+    "ocr_lines": [
+        {
+            "text": "41 Rozmer a druh pneumatík na náprave / zdvojená",
+            "confidence": 0.984401524066925
+        },
+        {
+            "text": "VOZIDLO",
+            "confidence": 0.9982671141624451
+        },
+        {
+            "text": "1. 120/70ZR17 M/CNorm,40,U,225kPa/NIE",
+            "confidence": 0.9986326694488525
+        },
+        {
+            "text": "MOTOCYKEL",
+            "confidence": 0.9999887943267822
+        },
+        {
+            "text": "1 Druh",
+            "confidence": 0.9981276988983154
+        },
+        {
+            "text": "2. 160/60ZR17 M/CNorm,63,U,250kPa/NIE",
+            "confidence": 0.9985076189041138
+        },
+        {
+            "text": "L3e-A2",
+            "confidence": 0.9999725222587585
+        },
+        {
+            "text": "3 E VINJKAEX650KKDA24273",
+            "confidence": 0.9959277510643005
+        },
+        {
+            "text": "2 J Kategória",
+            "confidence": 0.9609947204589844
+        },
+        {
+            "text": "3.-/NIE",
+            "confidence": 0.9546793699264526
+        },
+        {
+            "text": "KAWASAKI",
+            "confidence": 0.999939501285553
+        },
+        {
+            "text": "4 D.1 Značka",
+            "confidence": 0.9982606768608093
+        },
+        {
+            "text": "4./NIE",
+            "confidence": 0.9910519123077393
+        },
+        {
+            "text": "5 D.3 Obchodný názov",
+            "confidence": 0.9762046933174133
+        },
+        {
+            "text": "Ninja 650 ABS",
+            "confidence": 0.9999704360961914
+        },
+        {
+            "text": "42 Rozmer ráfikov na náprave",
+            "confidence": 0.999653697013855
+        },
+        {
+            "text": "EX650KA2/KA2/X",
+            "confidence": 0.9992541670799255
+        },
+        {
+            "text": "6-8 D.2 Typ / variant/ verzia",
+            "confidence": 0.9701613187789917
+        },
+        {
+            "text": "1. J17M/CxMT3,50",
+            "confidence": 0.997089147567749
+        },
+        {
+            "text": "KAWASAKI HEAVY IND. LTD.,JPN",
+            "confidence": 0.9984613656997681
+        },
+        {
+            "text": "9 Výrobca vozidla (podvozku)",
+            "confidence": 0.9964586496353149
+        },
+        {
+            "text": "2. J17M/CxMT4,50",
+            "confidence": 0.9984986782073975
+        },
+        {
+            "text": "e1*168/2013*00040*01",
+            "confidence": 0.9999672770500183
+        },
+        {
+            "text": "10 K Čislo typového schválenia EÚ",
+            "confidence": 0.9854158163070679
+        },
+        {
+            "text": "3.",
+            "confidence": 0.999956488609314
+        },
+        {
+            "text": "24.5.2017",
+            "confidence": 0.9999971389770508
+        },
+        {
+            "text": "11 Dátum typového schválenia EU",
+            "confidence": 0.9828799366950989
+        },
+        {
+            "text": "4.",
+            "confidence": 0.9999697804450989
+        },
+        {
+            "text": "MOTOR A PREVODOVKA",
+            "confidence": 0.9878444671630859
+        },
+        {
+            "text": "180m.h1",
+            "confidence": 0.9656705260276794
+        },
+        {
+            "text": "KAWASAKI HEAVY IND. LTD.,JPN",
+            "confidence": 0.9984521269798279
+        },
+        {
+            "text": "43 T Najväčšia konštrukčná rýchlosf vozidla",
+            "confidence": 0.9794440865516663
+        },
+        {
+            "text": "12 Výrobca motora",
+            "confidence": 0.97690749168396
+        },
+        {
+            "text": "SPÁJACIE ZARIADENIE",
+            "confidence": 0.9998542666435242
+        },
+        {
+            "text": "ER650AE",
+            "confidence": 0.9999802708625793
+        },
+        {
+            "text": "13 P.5 Identifikačné čislo motora (typ)",
+            "confidence": 0.9801059365272522
+        },
+        {
+            "text": "649.0m³15 Katalyzátor",
+            "confidence": 0.9743078351020813
+        },
+        {
+            "text": "KAT",
+            "confidence": 0.9999982714653015
+        },
+        {
+            "text": "44.1 Trieda",
+            "confidence": 0.9999809265136719
+        },
+        {
+            "text": "14 P.1 Zdvihový objem valcov",
+            "confidence": 0.9829214811325073
+        },
+        {
+            "text": "35.00",
+            "confidence": 0.9999988675117493
+        },
+        {
+            "text": "kW/",
+            "confidence": 0.9972540736198425
+        },
+        {
+            "text": "8000hin{1}",
+            "confidence": 0.8166664242744446
+        },
+        {
+            "text": "44.2 Značka",
+            "confidence": 0.9996710419654846
+        },
+        {
+            "text": "16-17 P.2/P.4 Najväčší výkon motora / otáčky",
+            "confidence": 0.9882250428199768
+        },
+        {
+            "text": "BENZÍN",
+            "confidence": 0.9962108135223389
+        },
+        {
+            "text": "44.3 Typ",
+            "confidence": 0.999916672706604
+        },
+        {
+            "text": "18 P.3 Druh paliva / zdroj energie",
+            "confidence": 0.9957993626594543
+        },
+        {
+            "text": "0.180W.kg1",
+            "confidence": 0.9173531532287598
+        },
+        {
+            "text": "45 Schvalovacia značka",
+            "confidence": 0.989769697189331
+        },
+        {
+            "text": "19 Q Výkon / hmotnost (kat. L)",
+            "confidence": 0.9776164293289185
+        },
+        {
+            "text": "MT/6",
+            "confidence": 0.9909026622772217
+        },
+        {
+            "text": "46.1-3 Najväčšia technicky prípustná hmotnost v bode spojenia",
+            "confidence": 0.9951902031898499
+        },
+        {
+            "text": "20 Prevodovka / počet stupňov",
+            "confidence": 0.9811893701553345
+        },
+        {
+            "text": "-kg točnica",
+            "confidence": 0.9806901812553406
+        },
+        {
+            "text": "-kg",
+            "confidence": 0.9794399738311768
+        },
+        {
+            "text": "horný záves",
+            "confidence": 0.9961904287338257
+        },
+        {
+            "text": "kg spodný záves",
+            "confidence": 0.9869168400764465
+        },
+        {
+            "text": "KAROSÉRIA (NADSTAVBA)",
+            "confidence": 0.998951256275177
+        },
+        {
+            "text": "MOTOCYKEL",
+            "confidence": 0.9999869465827942
+        },
+        {
+            "text": "EMISIE ZVUKU",
+            "confidence": 0.9993928074836731
+        },
+        {
+            "text": "21 Druh (typ)",
+            "confidence": 0.9999059438705444
+        },
+        {
+            "text": "47 EÚ/EHK 41-04",
+            "confidence": 0.9917803406715393
+        },
+        {
+            "text": "ZELENÁ",
+            "confidence": 0.9997228980064392
+        },
+        {
+            "text": "22 R Farba",
+            "confidence": 0.9985854029655457
+        },
+        {
+            "text": "23 Výrobca KAWASAKI HEAVY IND. LTD.,JPN",
+            "confidence": 0.9932241439819336
+        },
+        {
+            "text": "48.1-3 Hladina vonkajšieho zvuku vozidla",
+            "confidence": 0.999255359172821
+        },
+        {
+            "text": "U.2 pri otáčkach",
+            "confidence": 0.9995033144950867
+        },
+        {
+            "text": "4000min1",
+            "confidence": 0.9580479860305786
+        },
+        {
+            "text": "U.1 stojaceho",
+            "confidence": 0.9998911619186401
+        },
+        {
+            "text": "90.0dB(A)",
+            "confidence": 0.9963644742965698
+        },
+        {
+            "text": "24 Výrobné číslo",
+            "confidence": 0.9912720918655396
+        },
+        {
+            "text": "U.3 za jazdy",
+            "confidence": 0.979957103729248
+        },
+        {
+            "text": "71.0B(A)",
+            "confidence": 0.930488109588623
+        },
+        {
+            "text": "210",
+            "confidence": 0.9016458988189697
+        },
+        {
+            "text": "25.1 S.1 Počet miest na sedenie / z toho núdzových",
+            "confidence": 0.9859359264373779
+        },
+        {
+            "text": "EMISIE A SPOTREBA",
+            "confidence": 0.9991340637207031
+        },
+        {
+            "text": "0",
+            "confidence": 0.9986905455589294
+        },
+        {
+            "text": "25.3 Počet lôžok 0",
+            "confidence": 0.9330011010169983
+        },
+        {
+            "text": "25.2 S.2 Počet miest na státie",
+            "confidence": 0.9998176693916321
+        },
+        {
+            "text": "-kg",
+            "confidence": 0.9677475094795227
+        },
+        {
+            "text": "49 V.9 Emisie EÚ/EHK 134/2014*2016/1824A1 (EURO 4)",
+            "confidence": 0.9906987547874451
+        },
+        {
+            "text": "26 Zafaženie strechy",
+            "confidence": 0.9988416433334351
+        },
+        {
+            "text": "m³",
+            "confidence": 0.9768937826156616
+        },
+        {
+            "text": "50 Dymivost EÚ/EHK",
+            "confidence": 0.9975709915161133
+        },
+        {
+            "text": "27 Objem skrine - cisterny",
+            "confidence": 0.9930450916290283
+        },
+        {
+            "text": "15.0",
+            "confidence": 0.9999987483024597
+        },
+        {
+            "text": "51.1 V.1 CO 0.3110",
+            "confidence": 0.9995790123939514
+        },
+        {
+            "text": "g.km-11.2 V.2 HC 0.0460",
+            "confidence": 0.9685143232345581
+        },
+        {
+            "text": "g.km-1",
+            "confidence": 0.9997218251228333
+        },
+        {
+            "text": "28 W Objem palivovej nádrže",
+            "confidence": 0.9995957016944885
+        },
+        {
+            "text": "g.km",
+            "confidence": 0.9700225591659546
+        },
+        {
+            "text": "51.3 V.3 NOx",
+            "confidence": 0.9987265467643738
+        },
+        {
+            "text": "0.0360 g.km-51.4 V.4 HC+NOx",
+            "confidence": 0.9738447666168213
+        },
+        {
+            "text": "ROZMERY A HMOTNOSTI",
+            "confidence": 0.9937669038772583
+        },
+        {
+            "text": "1135mm",
+            "confidence": 0.9971043467521667
+        },
+        {
+            "text": "51.5 V.5 Častice",
+            "confidence": 0.9973865151405334
+        },
+        {
+            "text": "51.6 V.6 Kor. súčinitel absorpcie",
+            "confidence": 0.9985737800598145
+        },
+        {
+            "text": "d:",
+            "confidence": 0.9982307553291321
+        },
+        {
+            "text": "2055mm, š:",
+            "confidence": 0.8967405557632446
+        },
+        {
+            "text": "740mm,",
+            "confidence": 0.9998465180397034
+        },
+        {
+            "text": "V:",
+            "confidence": 0.8772311210632324
+        },
+        {
+            "text": "29 Celkové rozmery",
+            "confidence": 0.9743213653564453
+        },
+        {
+            "text": "51.7 V.7 CO2",
+            "confidence": 0.9499455094337463
+        },
+        {
+            "text": "105g.kml 51.8 V.8 Spotreba paliva",
+            "confidence": 0.9558437466621399
+        },
+        {
+            "text": "4.31.100 km1",
+            "confidence": 0.9278728365898132
+        },
+        {
+            "text": "d:",
+            "confidence": 0.999230146408081
+        },
+        {
+            "text": "-mm, š:",
+            "confidence": 0.9441744685173035
+        },
+        {
+            "text": "mm",
+            "confidence": 0.9998583793640137
+        },
+        {
+            "text": "30 Rozmery ložnej plochy",
+            "confidence": 0.9959626793861389
+        },
+        {
+            "text": "268kg",
+            "confidence": 0.999988853931427
+        },
+        {
+            "text": "DALŠIE ÚRADNÉ ZÁZNAMY",
+            "confidence": 0.9795823693275452
+        },
+        {
+            "text": "31 G Prevádzková hmotnost",
+            "confidence": 0.997205913066864
+        },
+        {
+            "text": "393kg",
+            "confidence": 0.9999904632568359
+        },
+        {
+            "text": "32 F.1 Najvačšia technicky prípustná celková hmotnost",
+            "confidence": 0.9775550365447998
+        },
+        {
+            "text": "33 N Najväčšia technicky pripustná hmotnost pripadajúca na nápravu 1. / 2. / 3. / 4.",
+            "confidence": 0.9609423875808716
+        },
+        {
+            "text": "140/270kg",
+            "confidence": 0.9993680119514465
+        },
+        {
+            "text": "0kg",
+            "confidence": 0.9988568425178528
+        },
+        {
+            "text": "34 F.3 Najväčšia technicky prípustná hmotnost jazdnej súpravy",
+            "confidence": 0.9741405248641968
+        },
+        {
+            "text": "35 Najväčšia technicky pripustná hmotnost prípojného vozidla",
+            "confidence": 0.9790360331535339
+        },
+        {
+            "text": "0kg",
+            "confidence": 0.9950993657112122
+        },
+        {
+            "text": "0kg",
+            "confidence": 0.9992000460624695
+        },
+        {
+            "text": "0.1 brzdeného:",
+            "confidence": 0.986347496509552
+        },
+        {
+            "text": "O.2 nebrzdeného:",
+            "confidence": 0.9715124368667603
+        },
+        {
+            "text": "BRZDY",
+            "confidence": 0.9999908208847046
+        },
+        {
+            "text": "3/2014",
+            "confidence": 0.999992311000824
+        },
+        {
+            "text": "36 EÚ/EHK",
+            "confidence": 0.98575758934021
+        },
+        {
+            "text": "ÁNO",
+            "confidence": 0.9864452481269836
+        },
+        {
+            "text": "37.4 Núdzová",
+            "confidence": 0.9990821480751038
+        },
+        {
+            "text": "NIE",
+            "confidence": 0.9999754428863525
+        },
+        {
+            "text": "37.1 Prevádzková",
+            "confidence": 0.9904996752738953
+        },
+        {
+            "text": "NIE",
+            "confidence": 0.9999753832817078
+        },
+        {
+            "text": "37.5 ABS ÁNO",
+            "confidence": 0.9930634498596191
+        },
+        {
+            "text": "37.2 Parkovacia",
+            "confidence": 0.9998576641082764
+        },
+        {
+            "text": "NIE",
+            "confidence": 0.999978244304657
+        },
+        {
+            "text": "37.3 Odlahčovacia",
+            "confidence": 0.9667115807533264
+        },
+        {
+            "text": "NÁPRAVY",
+            "confidence": 0.9995874762535095
+        },
+        {
+            "text": "DISKOVÉ",
+            "confidence": 0.9998181462287903
+        },
+        {
+            "text": "38 Druh kolies",
+            "confidence": 0.9999784827232361
+        },
+        {
+            "text": "2",
+            "confidence": 0.9999990463256836
+        },
+        {
+            "text": ", poháňané nápravy: 1. NIE 2. ÁNO. NIE 4. NIE",
+            "confidence": 0.9617986083030701
+        },
+        {
+            "text": "39 L Počet náprav",
+            "confidence": 0.9988123774528503
+        },
+        {
+            "text": "1410",
+            "confidence": 0.9999986886978149
+        },
+        {
+            "text": "40 M Rázvor [mm]",
+            "confidence": 0.9942602515220642
+        }
+    ]
+}
